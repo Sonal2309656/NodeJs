@@ -1,0 +1,13 @@
+{
+  "name": "bookstore-order-processing",
+  "version": "1.0.0",
+  "description": "Online Bookstore Order Processing with Async/Await",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node app.js"
+  },
+  "keywords": ["promises", "async-await", "order-processing", "bookstore"],
+  "author": "",
+  "license": "MIT"
+}

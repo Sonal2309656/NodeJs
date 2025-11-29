@@ -1,0 +1,14 @@
+{
+  "name": "movie-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Movie Streaming Platform with Dynamic Module Loading",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["modules", "dynamic-import", "movie-platform"],
+  "author": "",
+  "license": "MIT"
+}
